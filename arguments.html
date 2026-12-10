@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- arguments
+    <script>
+        function add(a, b){
+            let c = a+b
+            console.log(c)
+        }
+
+        let x=10
+        let y=20
+        add(x,y)
+    </script>-->
+
+    <!-- RETURN STATEMENT
+    <script>
+        function add1( x,y){
+            return x+y
+        }
+        let a =10
+        let b= 50
+        console.log(add1(a,b))
+    </script> -->
+
+    <script>
+        function payment(successcallback){
+            console.log("Payment is done")
+            successcallback()
+        }
+        function order(){
+            console.log("Order is confimed")
+        }
+        payment(order)
+    </script>
+    
+    <script>
+        function add(a, b){
+            console.log(a+b)
+        }
+        function calculator(callback){
+            callback(5,4)
+        }
+        calculator(add)
+    </script>
+    
+    
+</body>
+</html>
+

@@ -1,5 +1,4 @@
 # function: 
-
 syntax: 
 funciton func-name(){
     -
@@ -23,4 +22,13 @@ cont greet = function(){
 }
 greet()
 
+
+# Type of function 
+1. named function: using function name 
+eg: function greet(){
+    console.log("hello")
+
+}
+
+# paratmeterize function
 
