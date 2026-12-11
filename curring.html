@@ -1,0 +1,40 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <!-- <script>
+        function add(a){
+            return function add2(b){
+                return function add3(c){
+                    return a+b+c
+                } 
+            }
+        }
+        let r=add(1)(2)(3)
+        console.log(r)
+    </script> -->
+
+
+    <!-- arrow function  -->
+    <!-- <script>
+        const add= (a,b) => (c,d) => a+b+c+d   // const add= a=> b => a+b   // 
+        console.log(add(5,5)(5,5))
+    </script> -->
+
+    <script>
+        function add1(a,b){
+            let c= a+b
+            return function add2(c){
+                return c+a+b
+            }
+        }
+        let r =add1(5,5)
+        console.log(r)
+
+    </script>
+</body>
+</html>
