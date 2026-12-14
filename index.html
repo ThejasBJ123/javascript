@@ -1,0 +1,43 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Document</title>
+</head>
+<body>
+    <script>
+        const array = [10, 20, 30, 40, 50];
+
+        // indexOf
+        console.log(array.indexOf(30));
+        console.log(array.indexOf("ramma"));
+
+        // includes
+        console.log(array.includes(30));
+        console.log(array.includes("rama"));
+
+        // reduce 
+        const array5 = [1,2,3,4,5]
+        let r  = array5.reduce((acc, curr)=>acc+curr, 0 )
+        console.log(r)
+
+                
+        const array6 =[1,2,3,4,5,6,7]
+        let rr  = array6.reduce((acc, curr)=>acc*2+curr , 0 )
+
+        console.log(rr)
+
+        // map function
+        const array7 =[1,2,4,6,5]
+        console.log(array.map(n=> n*n))
+
+        // filter
+
+        const array8 =[1,2,4,6,5]
+        console.log(array.filter(n=> n%2==0))
+        
+    </script>
+</body>
+</html>
+
