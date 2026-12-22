@@ -6,7 +6,6 @@
 * dynamic in nature
 * it allows duplicate 
 
-
 const array = [10,20,"apple", 30]
 console.log(array)
 

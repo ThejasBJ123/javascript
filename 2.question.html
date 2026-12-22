@@ -1,0 +1,25 @@
+
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Addition</title>
+</head>
+<body>
+
+    <input type="number" id="n1" placeholder="Number 1">
+    <input type="number" id="n2" placeholder="Number 2">
+    <button onclick="add()">Add</button>
+
+    <p id="total"></p>
+
+    <script>
+        function add() {
+            let a = Number(document.getElementById("n1").value)
+            let b = Number(document.getElementById("n2").value)
+            let sum = a + b
+            document.getElementById("total").innerText = sum
+        }
+    </script>
+
+</body>
+</html>
